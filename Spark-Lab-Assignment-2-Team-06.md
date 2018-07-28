@@ -5,7 +5,9 @@ Name: Aravind Sheri, Class Id – 18, Team – 06
 Name: Durgam Dileep, Class Id – 03, Team – 06
 
 Task- 1:
+
 Classification Algorithms in Spark:
+
 Objective: Apply Classification Algorithms on the data sets that are provided in the lab and predict the values based on the values that are given in the dataset.
 
 Approach: Picked the Absenteeism as the data and loaded the data into the spark classification algorithm and fit the data into the model and predict the value based on the previous data. Different Classification algorithms are used to predict the data and calculate the loss and the accuracy to find the model accuracy and the various factors that affect the algorithm.
